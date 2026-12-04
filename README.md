@@ -36,7 +36,7 @@ I am a final-year Informatics student at the University of Piraeus. I work on ma
 | **Pugsight** *(in progress)* | Thesis project. Explainable AI interface for investment decision support. | React, Python |
 | [**AquaGuard / FishFarmMHW**](https://github.com/AggelosPsaras/FishFarmMHWproject) | Early-warning system for marine heatwaves at fish farms. Combines species temperature thresholds with an XGBoost classifier and turns the forecast into operational recommendations. | Python, Streamlit, XGBoost, pandas |
 | [**ThemeExplorer**](https://github.com/AggelosPsaras/ThemeExplorer) | Multi-screen Android application with input validation, Intent-based navigation, options menu and resource-driven content. | Java, Android, Material Components |
-| [**Vodafrog**](https://github.com/AggelosPsaras/Vodafrog) | Website for a fictional telecom provider, with a call-cost calculator, an interactive store map and a database-backed registration form. | HTML, CSS, JavaScript, PHP, MySQL |
+| [**Vodafrog**](https://github.com/AggelosPsaras/Vodafrog) · [Live](https://personalwebsite-ruby-chi-41.vercel.app/projects_list/Vodafrog/central) | Website for a fictional telecom provider, with a call-cost calculator, an interactive store map and a database-backed registration form. | HTML, CSS, JavaScript, PHP, MySQL |
 
 ## Technical skills
 
