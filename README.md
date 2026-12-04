@@ -51,7 +51,7 @@ I am a final-year Informatics student at the University of Piraeus. I work on ma
 ---
 
 <p align="center">
-  <sub>Open to collaboration and internship opportunities.</sub>
+  <sub>Open to collaboration and internship opportunities · psaras.aggelos2005@gmail.com</sub>
 </p>
 
 <p align="center">
