@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="50" viewBox="0 0 700 50">
+  <style>
+    .line {
+      font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 22px;
+      font-weight: 500;
+      letter-spacing: 1px;
+      fill: #388BFD;
+      opacity: 0;
+      animation: cycle 8s ease-in-out infinite;
+    }
+    .second { animation-delay: -4s; }
+    @keyframes cycle {
+      0%   { opacity: 0; transform: translateY(8px); }
+      8%   { opacity: 1; transform: translateY(0); }
+      42%  { opacity: 1; transform: translateY(0); }
+      50%  { opacity: 0; transform: translateY(-8px); }
+      100% { opacity: 0; transform: translateY(-8px); }
+    }
+  </style>
+  <text class="line" x="50%" y="32" text-anchor="middle">Machine Learning  |  Explainable AI</text>
+  <text class="line second" x="50%" y="32" text-anchor="middle">Informatics @ University of Piraeus</text>
+</svg>
