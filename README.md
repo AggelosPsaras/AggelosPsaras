@@ -1,7 +1,11 @@
 <h1 align="center">Aggelos Psaras</h1>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0D1117,50:0B3D91,100:1F6FEB&section=header&text=Aggelos%20Psaras&fontSize=46&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=Machine%20Learning%20%7C%20MLOps%20%7C%20DevOps&descSize=16&descAlignY=56&descAlign=50" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0D1117,50:0B3D91,100:1F6FEB&section=header&text=Aggelos%20Psaras&fontSize=46&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn" width="100%" />
+</p>
+
+<p align="center">
+  <img src="assets/subtitle.svg" alt="Machine Learning | Explainable AI — Informatics @ University of Piraeus" />
 </p>
 
 <p align="center">
