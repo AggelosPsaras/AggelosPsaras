@@ -1,16 +1,14 @@
 <h1 align="center">Aggelos Psaras</h1>
 
 <p align="center">
-  <a href="https://github.com/AggelosPsaras">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Predictions+are+only+useful+if+they+can+be+explained;Informatics+%40+University+of+Piraeus;Data+%2F+ML+%C2%B7+MLOps+%C2%B7+DevOps" alt="Typing SVG" />
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0D1117,50:0B3D91,100:1F6FEB&section=header&text=Aggelos%20Psaras&fontSize=46&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=Machine%20Learning%20%7C%20MLOps%20%7C%20DevOps&descSize=16&descAlignY=56&descAlign=50" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN">
+  <a href="https://www.linkedin.com/in/aggelos-psaras/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=444" />
   </a>
-  <a href="mailto:YOUR-EMAIL">
+  <a href="mailto:psaras.aggelos2005@gmail.com">
     <img src="https://img.shields.io/badge/Email-Get_in_touch-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=444" />
   </a>
   <a href="https://github.com/AggelosPsaras?tab=repositories">
@@ -53,5 +51,9 @@ I am a final-year Informatics student at the University of Piraeus. I work on ma
 ---
 
 <p align="center">
-  <sub>Open to collaboration and internship opportunities. Feel free to reach out.</sub>
+  <sub>Open to collaboration and internship opportunities.</sub>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:1F6FEB,50:0B3D91,100:0D1117&section=footer" width="100%" />
 </p>
