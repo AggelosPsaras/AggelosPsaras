@@ -27,7 +27,7 @@ I am a final-year Informatics student at the University of Piraeus. I work on ma
 ## Current focus
 
 - **Thesis**: *Design and Development of an Explainable Interface for AI-Driven Investment Decision Support Systems.* A full-stack application (React, Python) that produces market predictions and shows the reasoning behind each one, so that users can judge a recommendation rather than simply follow it.
-- **Internship**: Open to internship positions in Data / Machine Learning or MLOps.
+- **Internship**: Open to internship positions in Data / Machine Learning.
 
 ## Selected work
 
