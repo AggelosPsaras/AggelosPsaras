@@ -9,9 +9,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aggelos-psaras/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=444" />
-  </a>
   <a href="mailto:psaras.aggelos2005@gmail.com">
     <img src="https://img.shields.io/badge/Email-Get_in_touch-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=444" />
   </a>
